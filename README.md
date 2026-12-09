@@ -13,6 +13,6 @@ Communities stay unsafe, health risks go unreported, and basic services stay bro
 Fix MyTown closes the gap between citizens and their municipalities:
 - **Report on the spot** - submit an issue with location and photo of the issue
 - **See what's already reported** - prevent duplicates by viewing all the reports within your 10km radius
-- **Track in real time** - track your issue in real time from: Reported - Assigned - In progress - Resloved
+- **Track in real time** - track your issue in real time from: Reported - Assigned - In progress - Resolved
 - **Get Notified** - get notified whenever your issue has been fixed
 - **Admin assigns workers** - workers upload proof of progress and fix which builds trust 
