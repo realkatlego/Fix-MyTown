@@ -29,3 +29,13 @@ See the video for the full flow, or read the story:
 6. Admin logs in, sees the report on the dashboard, reviews it, and **assigns a worker**.
 7. . Worker sees clear instructions, fixes the light, and **uploads proof**.
 8. Mandla gets notified **issue resolved.**
+
+## Tech Stack
+
+| Layer | Technology | Why |
+|-------|-----------|-----|
+| Frontend | **React** | Component-based — changes don't reload the whole page |
+| Backend | **C#** | Catches errors before runtime — fewer bugs |
+| Framework | **.NET Framework** | Stable, strong security, used by large companies |
+| Database | **SQL** | Reliable data connections, strong relational integrity |
+| Maps | **Leaflet** | Free and mobile-friendly |
