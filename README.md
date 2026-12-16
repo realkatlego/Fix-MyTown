@@ -15,4 +15,17 @@ Fix MyTown closes the gap between citizens and their municipalities:
 - **See what's already reported** - prevent duplicates by viewing all the reports within your 10km radius
 - **Track in real time** - track your issue in real time from: Reported - Assigned - In progress - Resolved
 - **Get Notified** - get notified whenever your issue has been fixed
-- **Admin assigns workers** - workers upload proof of progress and fix which builds trust 
+- **Admin assigns workers** - workers upload proof of progress and fix which builds trust
+
+## Demo Walkthrough
+
+See the video for the full flow, or read the story:
+
+1. Mandla is stuck in traffic — a broken traffic light. No lights, cars are hooting, everyone is frustrated its a complete mess.
+2. He visits FixMyTown on his phone. Before signing up, he can see what's happening in his community.
+3. He tries to report but the platform shows him it's **already been reported**, so he doesn't duplicate it.
+4. He registers, logs in, and sees only issues within **10 km** relevant to him.
+5. He submits his report and can now **track it in real time**.
+6. Admin logs in, sees the report on the dashboard, reviews it, and **assigns a worker**.
+7. . Worker sees clear instructions, fixes the light, and **uploads proof**.
+8. Mandla gets notified **issue resolved.**
