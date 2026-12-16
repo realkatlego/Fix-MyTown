@@ -1,4 +1,4 @@
-# Fix-MyTown
+# Fix MyTown
 This is a platform that connects citizens with their municipalities. Report, track in real time, and get notified when issues are fixed. 
 
 [![Demo Video](https://img.shields.io/badge/▶%20Watch%20Demo-Video-red)](https://drive.google.com/file/d/1Uts4B5ypPs0HuQpqjhSUVtfO9E3d__1N/view?usp=drivesdk)
