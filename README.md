@@ -39,3 +39,11 @@ See the video for the full flow, or read the story:
 | Framework | **.NET Framework** | Stable, strong security, used by large companies |
 | Database | **SQL** | Reliable data connections, strong relational integrity |
 | Maps | **Leaflet** | Free and mobile-friendly |
+
+## SDG Alignment 🌍
+
+FixMyTown contributes to three UN Sustainable Development Goals:
+
+- **SDG 11 — Sustainable Cities and Communities**: safer, more responsive local infrastructure
+- **SDG 3 — Good Health and Well-being**: faster resolution of health hazards (e.g. broken water, garbage)
+- **SDG 4 — Quality Education**: reliable infrastructure supports better learning environments
